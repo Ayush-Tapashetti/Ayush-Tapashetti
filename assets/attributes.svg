@@ -5,14 +5,14 @@
 <text x="26" y="20" font-size="12" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">detailed attributes · every number is read off the GitHub profile · position CM · base 52 + profile polish 1</text>
 <g>
   <rect x="26" y="30" width="119.66666666666666" height="190" rx="10" fill="#08080a"/>
-  <text x="34" y="62" font-size="30" font-weight="800" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">71</text>
+  <text x="34" y="62" font-size="30" font-weight="800" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">72</text>
   <text x="131.66666666666666" y="60" text-anchor="end" font-size="16" font-weight="600" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">PAC</text>
   <line x1="34" y1="72" x2="131.66666666666666" y2="72" stroke="#34343a"/>
   <g class="row" style="animation-delay:0.00s">
-  <text x="34" y="92" font-size="19" font-weight="700" fill="#7ed957" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">81</text>
+  <text x="34" y="92" font-size="19" font-weight="700" fill="#7ed957" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">82</text>
   <text x="64" y="92" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Acceleration</text>
   <rect x="34" y="99" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="34" y="99" width="76.6" height="4" rx="2" fill="#7ed957"/>
+  <rect x="34" y="99" width="78.1" height="4" rx="2" fill="#7ed957"/>
 </g><g class="row" style="animation-delay:0.05s">
   <text x="34" y="124" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">61</text>
   <text x="64" y="124" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Sprint Speed</text>
