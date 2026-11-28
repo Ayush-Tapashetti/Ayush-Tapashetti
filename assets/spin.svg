@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="350" viewBox="0 0 830 350" role="img" aria-label="Golden Spin: 5 day streak, best 7">
+<defs><filter id="gray"><feColorMatrix type="saturate" values="0"/></filter><clipPath id="tc0"><rect x="316" y="74" width="114" height="180" rx="10"/></clipPath><clipPath id="tc1"><rect x="440" y="74" width="114" height="180" rx="10"/></clipPath><clipPath id="tc2"><rect x="564" y="74" width="114" height="180" rx="10"/></clipPath><clipPath id="tc3"><rect x="688" y="74" width="114" height="180" rx="10"/></clipPath></defs>
+<style>
+  text{font-family:'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace}
+  .glint{animation:spin 10.3s linear infinite}
+  @keyframes spin{from{stroke-dashoffset:0}to{stroke-dashoffset:-393.1}}
+  @media (prefers-reduced-motion:reduce){.glint{animation:none;opacity:0}}
+</style>
+<rect width="830" height="350" rx="18" fill="#0e0e0f"/>
+<rect x=".5" y=".5" width="829" height="349" rx="18" fill="none" stroke="#34343a"/>
+<text x="30" y="36" font-size="20" font-weight="700" fill="#ece9e2" style="font-family:'Hiragino Mincho ProN','Yu Mincho','Noto Serif','Georgia','Times New Roman',serif">Golden Spin</text>
+<text x="30" y="54" font-size="11.5" fill="#a6a49e">the golden spiral fills with your streak. 30 days completes the rotation.</text>
+<rect x="72.0" y="110.3" width="1.8" height="1.8" fill="#c4282d" fill-opacity="0.16" stroke="#c4282d" stroke-opacity="0.7"/><rect x="73.8" y="110.3" width="1.8" height="1.8" fill="#c4282d" fill-opacity="0.16" stroke="#c4282d" stroke-opacity="0.7"/><rect x="72.0" y="106.8" width="3.5" height="3.5" fill="#c4282d" fill-opacity="0.16" stroke="#c4282d" stroke-opacity="0.7"/><rect x="66.8" y="106.8" width="5.3" height="5.3" fill="#c4282d" fill-opacity="0.16" stroke="#c4282d" stroke-opacity="0.7"/><rect x="66.8" y="112.0" width="8.8" height="8.8" fill="#c4282d" fill-opacity="0.16" stroke="#c4282d" stroke-opacity="0.7"/><rect x="75.5" y="106.8" width="14.0" height="14.0" fill="#c4282d" fill-opacity="0.16" stroke="#c4282d" stroke-opacity="0.7"/><rect x="66.8" y="84.0" width="22.8" height="22.8" fill="#c4282d" fill-opacity="0.16" stroke="#c4282d" stroke-opacity="0.7"/><text x="71.8" y="98.0" font-size="10" fill="#ece9e2">13</text><rect x="30.0" y="84.0" width="36.8" height="36.8" fill="#1c1c1f" fill-opacity="0.5" stroke="#34343a" stroke-opacity="1"/><text x="35.0" y="98.0" font-size="10" fill="#6e6e74">21</text><rect x="30.0" y="120.8" width="59.5" height="59.5" fill="#1c1c1f" fill-opacity="0.5" stroke="#34343a" stroke-opacity="1"/><text x="35.0" y="134.8" font-size="10" fill="#6e6e74">34</text><rect x="89.5" y="84.0" width="96.3" height="96.3" fill="#1c1c1f" fill-opacity="0.5" stroke="#34343a" stroke-opacity="1"/><text x="94.5" y="98.0" font-size="10" fill="#6e6e74">55</text>
+<path d="M72.0 110.3A1.8 1.8 0 0 0 73.8 112.0A1.8 1.8 0 0 0 75.5 110.3A3.5 3.5 0 0 0 72.0 106.8A5.3 5.3 0 0 0 66.8 112.0A8.8 8.8 0 0 0 75.5 120.8A14.0 14.0 0 0 0 89.5 106.8A22.8 22.8 0 0 0 66.8 84.0A36.8 36.8 0 0 0 30.0 120.8A59.5 59.5 0 0 0 89.5 180.3A96.3 96.3 0 0 0 185.8 84.0" fill="none" stroke="#6e6e74" stroke-width="1.2"/>
+<path d="M72.0 110.3A1.8 1.8 0 0 0 73.8 112.0A1.8 1.8 0 0 0 75.5 110.3A3.5 3.5 0 0 0 72.0 106.8A5.3 5.3 0 0 0 66.8 112.0A8.8 8.8 0 0 0 75.5 120.8A14.0 14.0 0 0 0 89.5 106.8A22.8 22.8 0 0 0 66.8 84.0A36.8 36.8 0 0 0 30.0 120.8A59.5 59.5 0 0 0 89.5 180.3A96.3 96.3 0 0 0 185.8 84.0" fill="none" stroke="#ece9e2" stroke-width="3" stroke-linecap="round" stroke-dasharray="65.5 393.1"/>
+<path class="glint" d="M72.0 110.3A1.8 1.8 0 0 0 73.8 112.0A1.8 1.8 0 0 0 75.5 110.3A3.5 3.5 0 0 0 72.0 106.8A5.3 5.3 0 0 0 66.8 112.0A8.8 8.8 0 0 0 75.5 120.8A14.0 14.0 0 0 0 89.5 106.8A22.8 22.8 0 0 0 66.8 84.0A36.8 36.8 0 0 0 30.0 120.8A59.5 59.5 0 0 0 89.5 180.3A96.3 96.3 0 0 0 185.8 84.0" fill="none" stroke="#c4282d" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="11.8 381.3"/>
+<text x="30" y="282" font-size="34" font-weight="700" fill="#ece9e2">5<tspan font-size="13" font-weight="400" fill="#a6a49e">  day streak</tspan></text>
+<text x="30" y="304" font-size="12" fill="#a6a49e">best 7d · spin speed scales with streak</text>
+<text x="30" y="324" font-size="12" fill="#a6a49e">active : rest = <tspan fill="#ece9e2">0.15</tspan> · golden ratio φ = <tspan fill="#c4282d">1.618</tspan></text>
+<g>
+  <rect x="316" y="74" width="114" height="180" rx="10" fill="#1c1c1f" stroke="#c4282d" stroke-width="2.4"/>
+  <g clip-path="url(#tc0)"><text x="373" y="164" text-anchor="middle" font-size="12" fill="#6e6e74">ACT 1</text></g>
+  
+  <rect x="392" y="82" width="30" height="16" rx="8" fill="#c4282d"/><text x="407" y="94" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ece9e2">NOW</text>
+  <text x="373" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#ece9e2">ACT 1</text>
+  <text x="373" y="294" text-anchor="middle" font-size="11" fill="#a6a49e">3-day streak</text>
+</g><g>
+  <rect x="440" y="74" width="114" height="180" rx="10" fill="#1c1c1f" stroke="#34343a" stroke-width="1"/>
+  <g clip-path="url(#tc1)"><text x="497" y="164" text-anchor="middle" font-size="12" fill="#6e6e74">ACT 2</text></g>
+  <g transform="translate(497 160)" fill="none" stroke="#ece9e2" stroke-width="2" opacity=".9"><rect x="-8" y="-2" width="16" height="12" rx="2" fill="#000000"/><path d="M-5 -2V-6a5 5 0 0 1 10 0V-2"/></g>
+  
+  <text x="497" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#6e6e74">ACT 2</text>
+  <text x="497" y="294" text-anchor="middle" font-size="11" fill="#6e6e74">7-day streak</text>
+</g><g>
+  <rect x="564" y="74" width="114" height="180" rx="10" fill="#1c1c1f" stroke="#34343a" stroke-width="1"/>
+  <g clip-path="url(#tc2)"><text x="621" y="164" text-anchor="middle" font-size="12" fill="#6e6e74">ACT 3</text></g>
+  <g transform="translate(621 160)" fill="none" stroke="#ece9e2" stroke-width="2" opacity=".9"><rect x="-8" y="-2" width="16" height="12" rx="2" fill="#000000"/><path d="M-5 -2V-6a5 5 0 0 1 10 0V-2"/></g>
+  
+  <text x="621" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#6e6e74">ACT 3</text>
+  <text x="621" y="294" text-anchor="middle" font-size="11" fill="#6e6e74">14-day streak</text>
+</g><g>
+  <rect x="688" y="74" width="114" height="180" rx="10" fill="#1c1c1f" stroke="#34343a" stroke-width="1"/>
+  <g clip-path="url(#tc3)"><text x="745" y="164" text-anchor="middle" font-size="12" fill="#6e6e74">ACT 4</text></g>
+  <g transform="translate(745 160)" fill="none" stroke="#ece9e2" stroke-width="2" opacity=".9"><rect x="-8" y="-2" width="16" height="12" rx="2" fill="#000000"/><path d="M-5 -2V-6a5 5 0 0 1 10 0V-2"/></g>
+  
+  <text x="745" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#6e6e74">ACT 4</text>
+  <text x="745" y="294" text-anchor="middle" font-size="11" fill="#6e6e74">30-day streak</text>
+</g>
+</svg>
