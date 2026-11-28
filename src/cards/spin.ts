@@ -17,6 +17,14 @@ function img(name: string): string | null {
   return null;
 }
 const FIB = [1, 1, 2, 3, 5, 8, 13, 21, 34, 55];
+type BreakMode = "slot" | "flash" | "panel";
+/**
+ * Where the break image appears:
+ *  "slot"  : sits in the next locked ACT tile until your streak reaches it (default)
+ *  "flash" : the next locked tile shows its greyed art and the break image flashes over it every few seconds
+ *  "panel" : the 4 tiles are replaced by a big "STREAK BROKEN" panel, only when your streak is 0
+ */
+const BREAK_MODE: BreakMode = (process.env.GITSKIN_BREAK_MODE as BreakMode | undefined) ?? "slot";
 const FULL = 30; // a streak of this many days completes the rotation
 const ACTS: [name: string, days: number][] = [["ACT 1", 3], ["ACT 2", 7], ["ACT 3", 14], ["ACT 4", FULL]];
 const PHI = (1 + Math.sqrt(5)) / 2;
@@ -117,21 +125,30 @@ export function spinSvg(p: Profile): string {
   const lock = (cx: number, cy: number): string =>
     `<g transform="translate(${cx} ${cy})" fill="none" stroke="${C.text}" stroke-width="2" opacity=".9"><rect x="-8" y="-2" width="16" height="12" rx="2" fill="${C.crust}"/><path d="M-5 -2V-6a5 5 0 0 1 10 0V-2"/></g>`;
 
+  const breakData = img("break");
+
   const acts = ACTS.map(([name, n], i) => {
     const x = TX + i * (TW + GAP);
     const on = s.current >= n;
     const now = on && unlocked === i + 1;
+    const next = !on && unlocked === i;
     const data = img(`tusk-act${i + 1}`);
-    const art = data
+    let art = data
       ? `<image href="${data}" x="${x + 6}" y="${TY + 6}" width="${TW - 12}" height="${TH - 12}" preserveAspectRatio="xMidYMid meet"${on ? "" : ' filter="url(#gray)" opacity=".28"'}/>`
       : `<text x="${x + TW / 2}" y="${TY + TH / 2}" text-anchor="middle" font-size="12" fill="${C.overlay}">${name}</text>`;
+    if (next && breakData && BREAK_MODE !== "panel") {
+      const brk = `<image href="${breakData}" x="${x + 6}" y="${TY + 6}" width="${TW - 12}" height="${TH - 12}" preserveAspectRatio="xMidYMid slice"`;
+      art = BREAK_MODE === "slot" ? `${brk}/>` : `${art}${brk} class="brk"/>`;
+    }
     return `<g>
-  <rect x="${x}" y="${TY}" width="${TW}" height="${TH}" rx="10" fill="${C.surface0}" stroke="${on ? C.red : C.surface1}" stroke-width="${now ? 2.4 : 1}"/>
+  <rect x="${x}" y="${TY}" width="${TW}" height="${TH}" rx="10" fill="${C.surface0}" stroke="${on || next ? C.red : C.surface1}" stroke-width="${now || next ? 2.4 : 1}"${next ? ' stroke-dasharray="6 4"' : ""}/>
   <g clip-path="url(#tc${i})">${art}</g>
-  ${on ? "" : lock(x + TW / 2, TY + TH / 2 - 4)}
+  ${on || (next && BREAK_MODE === "slot" && breakData) ? "" : lock(x + TW / 2, TY + TH / 2 - 4)}
   ${now ? `<rect x="${x + TW - 38}" y="${TY + 8}" width="30" height="16" rx="8" fill="${C.red}"/><text x="${x + TW - 23}" y="${TY + 20}" text-anchor="middle" font-size="9.5" font-weight="700" fill="${C.text}">NOW</text>` : ""}
+  ${next && breakData && BREAK_MODE !== "panel" ? `<rect x="${x + TW - 42}" y="${TY + 8}" width="34" height="16" rx="8" fill="${C.red}"/><text x="${x + TW - 25}" y="${TY + 20}" text-anchor="middle" font-size="9.5" font-weight="700" fill="${C.text}">NEXT</text>` : ""}
   <text x="${x + TW / 2}" y="${TY + TH + 22}" text-anchor="middle" font-size="14" font-weight="700" fill="${on ? C.text : C.overlay}">${name}</text>
   <text x="${x + TW / 2}" y="${TY + TH + 40}" text-anchor="middle" font-size="11" fill="${on ? C.subtext : C.overlay}">${n}-day streak</text>
+  ${next ? `<text x="${x + TW / 2}" y="${TY + TH + 58}" text-anchor="middle" font-size="11" font-weight="700" fill="${C.red}">${n - s.current} day${n - s.current === 1 ? "" : "s"} to go</text>` : ""}
 </g>`;
   }).join("");
   const clips = ACTS.map((_, i) => `<clipPath id="tc${i}"><rect x="${TX + i * (TW + GAP)}" y="${TY}" width="${TW}" height="${TH}" rx="10"/></clipPath>`).join("");
@@ -141,7 +158,6 @@ export function spinSvg(p: Profile): string {
   for (let i = p.days.length - 1; i >= 0 && p.days[i]!.count === 0; i--) trailing++;
   let lastRun = 0;
   for (let i = p.days.length - 1 - trailing; i >= 0 && p.days[i]!.count > 0; i--) lastRun++;
-  const breakData = img("break");
   const brokenPanel = `<g>
   <clipPath id="bc"><rect x="${TX}" y="${TY}" width="252" height="${TH}" rx="10"/></clipPath>
   <rect x="${TX}" y="${TY}" width="252" height="${TH}" rx="10" fill="${C.surface0}" stroke="${C.red}" stroke-width="2"/>
@@ -163,7 +179,9 @@ export function spinSvg(p: Profile): string {
   text{font-family:${MONO}}
   .glint{animation:spin ${glintSecs.toFixed(1)}s linear infinite}
   @keyframes spin{from{stroke-dashoffset:0}to{stroke-dashoffset:-${L.toFixed(1)}}}
-  @media (prefers-reduced-motion:reduce){.glint{animation:none;opacity:0}}
+  .brk{opacity:0;animation:brk 7s ease-in-out infinite}
+  @keyframes brk{0%,82%{opacity:0}86%,92%{opacity:1}96%,100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.glint,.brk{animation:none;opacity:0}}
 </style>
 <rect width="${W}" height="${H}" rx="18" fill="${C.base}"/>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${C.surface1}"/>
@@ -174,8 +192,8 @@ ${tiles}
 ${frac > 0 ? `<path d="${d}" fill="none" stroke="${C.text}" stroke-width="3" stroke-linecap="round" stroke-dasharray="${(frac * L).toFixed(1)} ${L.toFixed(1)}"/>` : ""}
 ${frac > 0 ? `<path class="glint" d="${d}" fill="none" stroke="${C.red}" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="${(L * 0.03).toFixed(1)} ${(L * 0.97).toFixed(1)}"/>` : ""}
 <text x="30" y="282" font-size="34" font-weight="700" fill="${broken ? C.red : C.text}">${s.current}<tspan font-size="13" font-weight="400" fill="${C.subtext}">  day streak</tspan></text>
-<text x="30" y="304" font-size="12" fill="${C.subtext}">best ${s.longest}d · spin speed scales with streak</text>
+<text x="30" y="304" font-size="12" fill="${broken ? C.red : C.subtext}">${broken ? `streak broken · ${trailing}d idle · best ${s.longest}d` : `best ${s.longest}d · spin speed scales with streak`}</text>
 <text x="30" y="324" font-size="12" fill="${C.subtext}">active : rest = <tspan fill="${C.text}">${ratio}</tspan> · golden ratio φ = <tspan fill="${C.red}">${PHI.toFixed(3)}</tspan></text>
-${broken ? brokenPanel : acts}
+${BREAK_MODE === "panel" && broken ? brokenPanel : acts}
 </svg>`;
 }
