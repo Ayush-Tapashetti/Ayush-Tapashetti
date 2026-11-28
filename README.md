@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-<img src="assets/garden.svg" alt="My last 365 days of contributions, grown as a tree" width="830" />
+<img src="assets/spin.svg" alt="Golden Spin: my contribution streak as a golden spiral" width="830" />
 
 <br/><br/>
 
