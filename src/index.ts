@@ -8,7 +8,7 @@ import { chessSvg, fetchDailyPuzzle, fetchRatings } from "./cards/chess";
 import { fetchSvg } from "./cards/fetch";
 import { fifaSvg } from "./cards/fifa";
 import { fourierSvg } from "./cards/fourier";
-import { gardenSvg } from "./cards/garden";
+import { spinSvg } from "./cards/spin";
 import { scoutingSvg } from "./cards/scouting";
 import { trophiesSvg } from "./cards/trophies";
 import type { ChessData } from "./types";
@@ -32,7 +32,7 @@ async function main(): Promise<void> {
 
   const files: Record<string, string> = {
     banner: bannerSvg(profile),
-    garden: gardenSvg(profile),
+    spin: spinSvg(profile),
     card: fifaSvg(profile),
     chess: chessSvg(chess),
     scouting: scoutingSvg(profile),
