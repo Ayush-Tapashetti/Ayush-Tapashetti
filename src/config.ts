@@ -31,8 +31,6 @@ export const config: Config = {
   taglines: [
     "I use Arch, btw.",
     "Invincible under the sun.",
-    "Every position is a puzzle. Every bug is a mate in two.",
-    "Proofs first, then implementation; the order certainly doesn't concern me.",
   ],
   lichess: "",
   chesscom: "",
