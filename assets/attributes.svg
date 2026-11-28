@@ -2,142 +2,142 @@
 <style>.row{animation:in .5s ease-out both}@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.row{animation:none}}</style>
 <rect width="830" height="236" rx="16" fill="#0e0e0f"/>
 <rect x=".5" y=".5" width="829" height="235" rx="16" fill="none" stroke="#34343a"/>
-<text x="26" y="20" font-size="12" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">detailed attributes · every number is read off the GitHub profile · position CAM · base 70 + profile polish 3</text>
+<text x="26" y="20" font-size="12" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">detailed attributes · every number is read off the GitHub profile · position CM · base 52 + profile polish 1</text>
 <g>
   <rect x="26" y="30" width="119.66666666666666" height="190" rx="10" fill="#08080a"/>
-  <text x="34" y="62" font-size="30" font-weight="800" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">65</text>
+  <text x="34" y="62" font-size="30" font-weight="800" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">71</text>
   <text x="131.66666666666666" y="60" text-anchor="end" font-size="16" font-weight="600" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">PAC</text>
   <line x1="34" y1="72" x2="131.66666666666666" y2="72" stroke="#34343a"/>
   <g class="row" style="animation-delay:0.00s">
-  <text x="34" y="92" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">60</text>
+  <text x="34" y="92" font-size="19" font-weight="700" fill="#7ed957" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">81</text>
   <text x="64" y="92" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Acceleration</text>
   <rect x="34" y="99" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="34" y="99" width="45.1" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="34" y="99" width="76.6" height="4" rx="2" fill="#7ed957"/>
 </g><g class="row" style="animation-delay:0.05s">
-  <text x="34" y="124" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">69</text>
+  <text x="34" y="124" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">61</text>
   <text x="64" y="124" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Sprint Speed</text>
   <rect x="34" y="131" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="34" y="131" width="58.6" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="34" y="131" width="46.6" height="4" rx="2" fill="#f4d03f"/>
 </g>
 </g><g>
   <rect x="157.66666666666666" y="30" width="119.66666666666666" height="190" rx="10" fill="#08080a"/>
-  <text x="165.66666666666666" y="62" font-size="30" font-weight="800" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">73</text>
+  <text x="165.66666666666666" y="62" font-size="30" font-weight="800" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">50</text>
   <text x="263.3333333333333" y="60" text-anchor="end" font-size="16" font-weight="600" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">SHO</text>
   <line x1="165.66666666666666" y1="72" x2="263.3333333333333" y2="72" stroke="#34343a"/>
   <g class="row" style="animation-delay:0.08s">
-  <text x="165.66666666666666" y="92" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">62</text>
+  <text x="165.66666666666666" y="92" font-size="19" font-weight="700" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">40</text>
   <text x="195.66666666666666" y="92" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Finishing</text>
   <rect x="165.66666666666666" y="99" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="165.66666666666666" y="99" width="48.1" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="165.66666666666666" y="99" width="15.0" height="4" rx="2" fill="#ef5350"/>
 </g><g class="row" style="animation-delay:0.13s">
-  <text x="165.66666666666666" y="124" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">59</text>
+  <text x="165.66666666666666" y="124" font-size="19" font-weight="700" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">40</text>
   <text x="195.66666666666666" y="124" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Shot Power</text>
   <rect x="165.66666666666666" y="131" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="165.66666666666666" y="131" width="43.6" height="4" rx="2" fill="#f39c3d"/>
+  <rect x="165.66666666666666" y="131" width="15.0" height="4" rx="2" fill="#ef5350"/>
 </g><g class="row" style="animation-delay:0.18s">
-  <text x="165.66666666666666" y="156" font-size="19" font-weight="700" fill="#18d26e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">99</text>
+  <text x="165.66666666666666" y="156" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">70</text>
   <text x="195.66666666666666" y="156" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Penalties</text>
   <rect x="165.66666666666666" y="163" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="165.66666666666666" y="163" width="103.7" height="4" rx="2" fill="#18d26e"/>
+  <rect x="165.66666666666666" y="163" width="60.1" height="4" rx="2" fill="#f4d03f"/>
 </g>
 </g><g>
   <rect x="289.3333333333333" y="30" width="119.66666666666666" height="190" rx="10" fill="#08080a"/>
-  <text x="297.3333333333333" y="62" font-size="30" font-weight="800" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">62</text>
+  <text x="297.3333333333333" y="62" font-size="30" font-weight="800" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">40</text>
   <text x="395" y="60" text-anchor="end" font-size="16" font-weight="600" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">PAS</text>
   <line x1="297.3333333333333" y1="72" x2="395" y2="72" stroke="#34343a"/>
   <g class="row" style="animation-delay:0.16s">
-  <text x="297.3333333333333" y="92" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">65</text>
+  <text x="297.3333333333333" y="92" font-size="19" font-weight="700" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">40</text>
   <text x="327.3333333333333" y="92" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Vision</text>
   <rect x="297.3333333333333" y="99" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="297.3333333333333" y="99" width="52.6" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="297.3333333333333" y="99" width="15.0" height="4" rx="2" fill="#ef5350"/>
 </g><g class="row" style="animation-delay:0.21s">
-  <text x="297.3333333333333" y="124" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">59</text>
+  <text x="297.3333333333333" y="124" font-size="19" font-weight="700" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">40</text>
   <text x="327.3333333333333" y="124" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Short Passing</text>
   <rect x="297.3333333333333" y="131" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="297.3333333333333" y="131" width="43.6" height="4" rx="2" fill="#f39c3d"/>
+  <rect x="297.3333333333333" y="131" width="15.0" height="4" rx="2" fill="#ef5350"/>
 </g><g class="row" style="animation-delay:0.26s">
-  <text x="297.3333333333333" y="156" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">70</text>
+  <text x="297.3333333333333" y="156" font-size="19" font-weight="700" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">40</text>
   <text x="327.3333333333333" y="156" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Crossing</text>
   <rect x="297.3333333333333" y="163" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="297.3333333333333" y="163" width="60.1" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="297.3333333333333" y="163" width="15.0" height="4" rx="2" fill="#ef5350"/>
 </g><g class="row" style="animation-delay:0.31s">
-  <text x="297.3333333333333" y="188" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">53</text>
+  <text x="297.3333333333333" y="188" font-size="19" font-weight="700" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">41</text>
   <text x="327.3333333333333" y="188" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Long Passing</text>
   <rect x="297.3333333333333" y="195" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="297.3333333333333" y="195" width="34.6" height="4" rx="2" fill="#f39c3d"/>
+  <rect x="297.3333333333333" y="195" width="16.5" height="4" rx="2" fill="#ef5350"/>
 </g>
 </g><g>
   <rect x="421" y="30" width="119.66666666666666" height="190" rx="10" fill="#08080a"/>
-  <text x="429" y="62" font-size="30" font-weight="800" fill="#7ed957" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">78</text>
+  <text x="429" y="62" font-size="30" font-weight="800" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">71</text>
   <text x="526.6666666666666" y="60" text-anchor="end" font-size="16" font-weight="600" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">DRI</text>
   <line x1="429" y1="72" x2="526.6666666666666" y2="72" stroke="#34343a"/>
   <g class="row" style="animation-delay:0.24s">
-  <text x="429" y="92" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">74</text>
+  <text x="429" y="92" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">67</text>
   <text x="459" y="92" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Dribbling</text>
   <rect x="429" y="99" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="429" y="99" width="66.1" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="429" y="99" width="55.6" height="4" rx="2" fill="#f4d03f"/>
 </g><g class="row" style="animation-delay:0.29s">
-  <text x="429" y="124" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">70</text>
+  <text x="429" y="124" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">61</text>
   <text x="459" y="124" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Ball Control</text>
   <rect x="429" y="131" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="429" y="131" width="60.1" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="429" y="131" width="46.6" height="4" rx="2" fill="#f4d03f"/>
 </g><g class="row" style="animation-delay:0.34s">
-  <text x="429" y="156" font-size="19" font-weight="700" fill="#18d26e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">90</text>
+  <text x="429" y="156" font-size="19" font-weight="700" fill="#7ed957" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">86</text>
   <text x="459" y="156" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Agility</text>
   <rect x="429" y="163" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="429" y="163" width="90.1" height="4" rx="2" fill="#18d26e"/>
+  <rect x="429" y="163" width="84.1" height="4" rx="2" fill="#7ed957"/>
 </g>
 </g><g>
   <rect x="552.6666666666666" y="30" width="119.66666666666666" height="190" rx="10" fill="#08080a"/>
-  <text x="560.6666666666666" y="62" font-size="30" font-weight="800" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">57</text>
+  <text x="560.6666666666666" y="62" font-size="30" font-weight="800" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">46</text>
   <text x="658.3333333333333" y="60" text-anchor="end" font-size="16" font-weight="600" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">DEF</text>
   <line x1="560.6666666666666" y1="72" x2="658.3333333333333" y2="72" stroke="#34343a"/>
   <g class="row" style="animation-delay:0.32s">
-  <text x="560.6666666666666" y="92" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">58</text>
+  <text x="560.6666666666666" y="92" font-size="19" font-weight="700" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">40</text>
   <text x="590.6666666666666" y="92" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Interceptions</text>
   <rect x="560.6666666666666" y="99" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="560.6666666666666" y="99" width="42.1" height="4" rx="2" fill="#f39c3d"/>
+  <rect x="560.6666666666666" y="99" width="15.0" height="4" rx="2" fill="#ef5350"/>
 </g><g class="row" style="animation-delay:0.37s">
-  <text x="560.6666666666666" y="124" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">51</text>
+  <text x="560.6666666666666" y="124" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">46</text>
   <text x="590.6666666666666" y="124" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Standing Tackle</text>
   <rect x="560.6666666666666" y="131" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="560.6666666666666" y="131" width="31.6" height="4" rx="2" fill="#f39c3d"/>
+  <rect x="560.6666666666666" y="131" width="24.0" height="4" rx="2" fill="#f39c3d"/>
 </g><g class="row" style="animation-delay:0.42s">
-  <text x="560.6666666666666" y="156" font-size="19" font-weight="700" fill="#ef5350" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">44</text>
+  <text x="560.6666666666666" y="156" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">49</text>
   <text x="590.6666666666666" y="156" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Sliding Tackle</text>
   <rect x="560.6666666666666" y="163" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="560.6666666666666" y="163" width="21.0" height="4" rx="2" fill="#ef5350"/>
+  <rect x="560.6666666666666" y="163" width="28.5" height="4" rx="2" fill="#f39c3d"/>
 </g><g class="row" style="animation-delay:0.47s">
-  <text x="560.6666666666666" y="188" font-size="19" font-weight="700" fill="#7ed957" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">75</text>
+  <text x="560.6666666666666" y="188" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">49</text>
   <text x="590.6666666666666" y="188" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Marking</text>
   <rect x="560.6666666666666" y="195" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="560.6666666666666" y="195" width="67.6" height="4" rx="2" fill="#7ed957"/>
+  <rect x="560.6666666666666" y="195" width="28.5" height="4" rx="2" fill="#f39c3d"/>
 </g>
 </g><g>
   <rect x="684.3333333333333" y="30" width="119.66666666666666" height="190" rx="10" fill="#08080a"/>
-  <text x="692.3333333333333" y="62" font-size="30" font-weight="800" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">65</text>
+  <text x="692.3333333333333" y="62" font-size="30" font-weight="800" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">49</text>
   <text x="789.9999999999999" y="60" text-anchor="end" font-size="16" font-weight="600" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">PHY</text>
   <line x1="692.3333333333333" y1="72" x2="789.9999999999999" y2="72" stroke="#34343a"/>
   <g class="row" style="animation-delay:0.40s">
-  <text x="692.3333333333333" y="92" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">57</text>
+  <text x="692.3333333333333" y="92" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">45</text>
   <text x="722.3333333333333" y="92" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Stamina</text>
   <rect x="692.3333333333333" y="99" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="692.3333333333333" y="99" width="40.6" height="4" rx="2" fill="#f39c3d"/>
+  <rect x="692.3333333333333" y="99" width="22.5" height="4" rx="2" fill="#f39c3d"/>
 </g><g class="row" style="animation-delay:0.45s">
-  <text x="692.3333333333333" y="124" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">66</text>
+  <text x="692.3333333333333" y="124" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">49</text>
   <text x="722.3333333333333" y="124" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Strength</text>
   <rect x="692.3333333333333" y="131" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="692.3333333333333" y="131" width="54.1" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="692.3333333333333" y="131" width="28.5" height="4" rx="2" fill="#f39c3d"/>
 </g><g class="row" style="animation-delay:0.50s">
-  <text x="692.3333333333333" y="156" font-size="19" font-weight="700" fill="#7ed957" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">75</text>
+  <text x="692.3333333333333" y="156" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">47</text>
   <text x="722.3333333333333" y="156" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Jumping</text>
   <rect x="692.3333333333333" y="163" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="692.3333333333333" y="163" width="67.6" height="4" rx="2" fill="#7ed957"/>
+  <rect x="692.3333333333333" y="163" width="25.5" height="4" rx="2" fill="#f39c3d"/>
 </g><g class="row" style="animation-delay:0.55s">
-  <text x="692.3333333333333" y="188" font-size="19" font-weight="700" fill="#f4d03f" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">62</text>
+  <text x="692.3333333333333" y="188" font-size="19" font-weight="700" fill="#f39c3d" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">55</text>
   <text x="722.3333333333333" y="188" font-size="11" fill="#ece9e2" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">Aggression</text>
   <rect x="692.3333333333333" y="195" width="103.66666666666666" height="4" rx="2" fill="#1c1c1f"/>
-  <rect x="692.3333333333333" y="195" width="48.1" height="4" rx="2" fill="#f4d03f"/>
+  <rect x="692.3333333333333" y="195" width="37.6" height="4" rx="2" fill="#f39c3d"/>
 </g>
 </g>
 </svg>
