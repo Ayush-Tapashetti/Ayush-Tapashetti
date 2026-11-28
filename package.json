@@ -1,0 +1,20 @@
+{
+  "name": "gitskin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Self-updating GitHub profile skin: sakura contribution tree, FIFA dev card, chess puzzle, Arch fetch.",
+  "scripts": {
+    "build": "tsx src/index.ts",
+    "preview": "tsx src/index.ts --mock",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "chess.js": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
