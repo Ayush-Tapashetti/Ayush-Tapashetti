@@ -54,10 +54,10 @@
   <text x="661.875" y="150" text-anchor="middle" font-size="9.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">20 peak days</text>
 </g><g class="b" style="animation-delay:0.56s">
   <circle cx="760.625" cy="62" r="34" fill="#08080a" stroke="#34343a" stroke-width="1.5"/>
-  <circle cx="760.625" cy="62" r="34" fill="none" stroke="#ffd86b" stroke-opacity=".55" stroke-width="3" stroke-dasharray="133.2 213.6" transform="rotate(-90 760.625 62)"/>
+  <circle cx="760.625" cy="62" r="34" fill="none" stroke="#ffd86b" stroke-opacity=".55" stroke-width="3" stroke-dasharray="135.7 213.6" transform="rotate(-90 760.625 62)"/>
   <g transform="translate(760.625 62)"><path d="M-11 -12H11V-4A11 11 0 0 1-11 -4ZM-11 -9H-17Q-17 0 -9 1M11 -9H17Q17 0 9 1M-3 6H3V11H8V15H-8V11H-3Z" fill="none" stroke="#6e6e74" stroke-width="1.8" stroke-linejoin="round" opacity="0.7"/></g>
   <text x="760.625" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">BALLON D'OR</text>
-  <text x="760.625" y="134" text-anchor="middle" font-size="10.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">53/85</text>
+  <text x="760.625" y="134" text-anchor="middle" font-size="10.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">54/85</text>
   <text x="760.625" y="150" text-anchor="middle" font-size="9.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">85 overall</text>
 </g>
 </svg>
