@@ -12,12 +12,12 @@
 <rect x="2" y="2" width="856" height="446" rx="10" fill="#000000"/>
 <text x="26" y="46"><tspan fill="#a9bba3">$</tspan></text>
 <text x="26" y="46" clip-path="url(#typed)" xml:space="preserve" fill="#ece9e2">  fastfetch --config gitskin</text>
-<g transform="translate(32 72) scale(3.3)" fill="#c4282d" fill-opacity=".16" stroke="#c4282d" stroke-width="1.5" stroke-linejoin="round"><path d="M13 38C13 30 16 27 19 24C17 24 14 26 11 26C11 22 15 20 17 16C18 14 19 11 20 8C22 9 23 10 24 11C30 12 35 18 35 28L34 38z"/><circle cx="20.5" cy="15.5" r="1.2" fill="#c4282d" stroke="none"/></g><text x="106.25" y="242.5" text-anchor="middle" fill="#6e6e74" font-size="12">knight · 4/6 today</text>
+<g transform="translate(32 72) scale(3.3)" fill="#c4282d" fill-opacity=".16" stroke="#c4282d" stroke-width="1.5" stroke-linejoin="round"><path d="M12 9h5v4h3.5V9h4v4H28V9h5v9l-4 3v10l4 3v4H12v-4l4-3V21l-4-3z"/></g><text x="106.25" y="242.5" text-anchor="middle" fill="#6e6e74" font-size="12">rook · 5/6 today</text>
 <g class="l" style="animation-delay:1.70s"><text x="216" y="78" fill="#c4282d" font-weight="700">zoro@Ayush</text></g>
 <g class="l" style="animation-delay:1.81s"><rect x="216" y="87" width="81.3" height="1.2" fill="#6e6e74"/></g>
 <g class="l" style="animation-delay:1.92s"><text x="216" y="114" fill="#c8c5bd" font-weight="700">OS</text><text x="297.27" y="114" fill="#ece9e2">Arch Linux x86_64 (btw)</text></g>
 <g class="l" style="animation-delay:2.03s"><text x="216" y="134" fill="#c8c5bd" font-weight="700">Kernel</text><text x="297.27" y="134" fill="#ece9e2">Python (7 langs)</text></g>
-<g class="l" style="animation-delay:2.14s"><text x="216" y="154" fill="#c8c5bd" font-weight="700">Uptime</text><text x="297.27" y="154" fill="#ece9e2">9 months (since 2026)</text></g>
+<g class="l" style="animation-delay:2.14s"><text x="216" y="154" fill="#c8c5bd" font-weight="700">Uptime</text><text x="297.27" y="154" fill="#ece9e2">10 months (since 2026)</text></g>
 <g class="l" style="animation-delay:2.25s"><text x="216" y="174" fill="#c8c5bd" font-weight="700">Shell</text><text x="297.27" y="174" fill="#ece9e2">zsh (oh-my-zsh)</text></g>
 <g class="l" style="animation-delay:2.36s"><text x="216" y="194" fill="#c8c5bd" font-weight="700">Editor</text><text x="297.27" y="194" fill="#ece9e2">nano</text></g>
 <g class="l" style="animation-delay:2.47s"><text x="216" y="214" fill="#c8c5bd" font-weight="700">Memory</text><text x="297.27" y="214" fill="#ece9e2">217 commits / 1 stars</text></g>
