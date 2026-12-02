@@ -5,10 +5,10 @@
 <text x="26" y="26" font-size="12" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">trophy cabinet · 2/8 unlocked · rings show progress</text>
 <g class="b" style="animation-delay:0.00s">
   <circle cx="69.375" cy="62" r="34" fill="#08080a" stroke="#34343a" stroke-width="1.5"/>
-  <circle cx="69.375" cy="62" r="34" fill="none" stroke="#f6c945" stroke-opacity=".55" stroke-width="3" stroke-dasharray="97.0 213.6" transform="rotate(-90 69.375 62)"/>
+  <circle cx="69.375" cy="62" r="34" fill="none" stroke="#f6c945" stroke-opacity=".55" stroke-width="3" stroke-dasharray="99.5 213.6" transform="rotate(-90 69.375 62)"/>
   <g transform="translate(69.375 62)"><path d="M-11 -12H11V-4A11 11 0 0 1-11 -4ZM-11 -9H-17Q-17 0 -9 1M11 -9H17Q17 0 9 1M-3 6H3V11H8V15H-8V11H-3Z" fill="none" stroke="#6e6e74" stroke-width="1.8" stroke-linejoin="round" opacity="0.7"/></g>
   <text x="69.375" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">GOLDEN BOOT</text>
-  <text x="69.375" y="134" text-anchor="middle" font-size="10.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">227/500</text>
+  <text x="69.375" y="134" text-anchor="middle" font-size="10.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">233/500</text>
   <text x="69.375" y="150" text-anchor="middle" font-size="9.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">500 commits</text>
 </g><g class="b" style="animation-delay:0.08s">
   <circle cx="168.125" cy="62" r="34" fill="#08080a" stroke="#c8a27c" stroke-width="2.5"/>
@@ -33,10 +33,10 @@
   <text x="365.625" y="150" text-anchor="middle" font-size="9.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">20 reviews</text>
 </g><g class="b" style="animation-delay:0.32s">
   <circle cx="464.375" cy="62" r="34" fill="#08080a" stroke="#34343a" stroke-width="1.5"/>
-  <circle cx="464.375" cy="62" r="34" fill="none" stroke="#c8c5bd" stroke-opacity=".55" stroke-width="3" stroke-dasharray="48.1 213.6" transform="rotate(-90 464.375 62)"/>
+  <circle cx="464.375" cy="62" r="34" fill="none" stroke="#c8c5bd" stroke-opacity=".55" stroke-width="3" stroke-dasharray="49.1 213.6" transform="rotate(-90 464.375 62)"/>
   <g transform="translate(464.375 62)"><path d="M-11 -12H11V-4A11 11 0 0 1-11 -4ZM-11 -9H-17Q-17 0 -9 1M11 -9H17Q17 0 9 1M-3 6H3V11H8V15H-8V11H-3Z" fill="none" stroke="#6e6e74" stroke-width="1.8" stroke-linejoin="round" opacity="0.7"/></g>
   <text x="464.375" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">EVER-PRESENT</text>
-  <text x="464.375" y="134" text-anchor="middle" font-size="10.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">45/200</text>
+  <text x="464.375" y="134" text-anchor="middle" font-size="10.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">46/200</text>
   <text x="464.375" y="150" text-anchor="middle" font-size="9.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">200 active days</text>
 </g><g class="b" style="animation-delay:0.40s">
   <circle cx="563.125" cy="62" r="34" fill="#08080a" stroke="#9b9aa0" stroke-width="2.5"/>
@@ -54,10 +54,10 @@
   <text x="661.875" y="150" text-anchor="middle" font-size="9.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">20 peak days</text>
 </g><g class="b" style="animation-delay:0.56s">
   <circle cx="760.625" cy="62" r="34" fill="#08080a" stroke="#34343a" stroke-width="1.5"/>
-  <circle cx="760.625" cy="62" r="34" fill="none" stroke="#ffd86b" stroke-opacity=".55" stroke-width="3" stroke-dasharray="135.7 213.6" transform="rotate(-90 760.625 62)"/>
+  <circle cx="760.625" cy="62" r="34" fill="none" stroke="#ffd86b" stroke-opacity=".55" stroke-width="3" stroke-dasharray="138.2 213.6" transform="rotate(-90 760.625 62)"/>
   <g transform="translate(760.625 62)"><path d="M-11 -12H11V-4A11 11 0 0 1-11 -4ZM-11 -9H-17Q-17 0 -9 1M11 -9H17Q17 0 9 1M-3 6H3V11H8V15H-8V11H-3Z" fill="none" stroke="#6e6e74" stroke-width="1.8" stroke-linejoin="round" opacity="0.7"/></g>
   <text x="760.625" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#a6a49e" font-family="'Bahnschrift','DIN Condensed','Roboto Condensed','Oswald','Arial Narrow','Liberation Sans Narrow','Segoe UI',sans-serif">BALLON D'OR</text>
-  <text x="760.625" y="134" text-anchor="middle" font-size="10.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">54/85</text>
+  <text x="760.625" y="134" text-anchor="middle" font-size="10.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">55/85</text>
   <text x="760.625" y="150" text-anchor="middle" font-size="9.5" fill="#6e6e74" font-family="'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace">85 overall</text>
 </g>
 </svg>
