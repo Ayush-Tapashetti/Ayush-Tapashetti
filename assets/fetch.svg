@@ -12,7 +12,7 @@
 <rect x="2" y="2" width="856" height="446" rx="10" fill="#000000"/>
 <text x="26" y="46"><tspan fill="#a9bba3">$</tspan></text>
 <text x="26" y="46" clip-path="url(#typed)" xml:space="preserve" fill="#ece9e2">  fastfetch --config gitskin</text>
-<g transform="translate(32 72) scale(3.3)" fill="#c4282d" fill-opacity=".16" stroke="#c4282d" stroke-width="1.5" stroke-linejoin="round"><path d="M11 14l4 14h15l4-14-6 8-5-10-5 10z"/><circle cx="11" cy="13" r="2.2"/><circle cx="17" cy="9" r="2.2"/><circle cx="22.5" cy="8" r="2.2"/><circle cx="28" cy="9" r="2.2"/><circle cx="34" cy="13" r="2.2"/><path d="M15 28C15 33 13 34 12 37h21c-1-3-3-4-3-9z"/><path d="M11 40h23v-3H11z"/></g><text x="106.25" y="242.5" text-anchor="middle" fill="#6e6e74" font-size="12">queen · 2/6 today</text>
+<g transform="translate(32 72) scale(3.3)" fill="#c4282d" fill-opacity=".16" stroke="#c4282d" stroke-width="1.5" stroke-linejoin="round"><circle cx="22.5" cy="8" r="2.4"/><ellipse cx="22.5" cy="17" rx="5.6" ry="7.6"/><path d="M17 36C17 30 19 26 22.5 23C26 26 28 30 28 36z"/><path d="M12 38h21v-3H12z"/><path d="M20 14.5l5 5" stroke="#c4282d" stroke-width="1.4" fill="none"/></g><text x="106.25" y="242.5" text-anchor="middle" fill="#6e6e74" font-size="12">bishop · 3/6 today</text>
 <g class="l" style="animation-delay:1.70s"><text x="216" y="78" fill="#c4282d" font-weight="700">zoro@Ayush</text></g>
 <g class="l" style="animation-delay:1.81s"><rect x="216" y="87" width="81.3" height="1.2" fill="#6e6e74"/></g>
 <g class="l" style="animation-delay:1.92s"><text x="216" y="114" fill="#c8c5bd" font-weight="700">OS</text><text x="297.27" y="114" fill="#ece9e2">Arch Linux x86_64 (btw)</text></g>
@@ -20,7 +20,7 @@
 <g class="l" style="animation-delay:2.14s"><text x="216" y="154" fill="#c8c5bd" font-weight="700">Uptime</text><text x="297.27" y="154" fill="#ece9e2">10 months (since 2026)</text></g>
 <g class="l" style="animation-delay:2.25s"><text x="216" y="174" fill="#c8c5bd" font-weight="700">Shell</text><text x="297.27" y="174" fill="#ece9e2">zsh (oh-my-zsh)</text></g>
 <g class="l" style="animation-delay:2.36s"><text x="216" y="194" fill="#c8c5bd" font-weight="700">Editor</text><text x="297.27" y="194" fill="#ece9e2">nano</text></g>
-<g class="l" style="animation-delay:2.47s"><text x="216" y="214" fill="#c8c5bd" font-weight="700">Memory</text><text x="297.27" y="214" fill="#ece9e2">246 commits / 2 stars</text></g>
+<g class="l" style="animation-delay:2.47s"><text x="216" y="214" fill="#c8c5bd" font-weight="700">Memory</text><text x="297.27" y="214" fill="#ece9e2">248 commits / 2 stars</text></g>
 <g class="l" style="animation-delay:2.58s"><text x="216" y="234" fill="#c8c5bd" font-weight="700">Club</text><text x="297.27" y="234" fill="#ece9e2">ARCH</text></g>
 <g class="l" style="animation-delay:2.69s"><text x="216" y="254" fill="#c8c5bd" font-weight="700">Opening</text><text x="297.27" y="254" fill="#ece9e2">Sicilian Defence</text></g>
 <g class="l" style="animation-delay:2.80s"><rect x="216.0" y="267" width="186.9" height="14" fill="#3572A5"/><rect x="402.9" y="267" width="154.4" height="14" fill="#3178c6"/><rect x="557.3" y="267" width="8.1" height="14" fill="#f1e05a"/><rect x="565.5" y="267" width="8.1" height="14" fill="#663399"/><rect x="573.6" y="267" width="0.0" height="14" fill="#89e051"/></g>
