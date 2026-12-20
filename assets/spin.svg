@@ -36,7 +36,7 @@
 
 <text x="30" y="124" font-size="10.5" letter-spacing="1.5" fill="#6e6e74">CURRENT STREAK</text>
 <text x="30" y="166" font-size="38" font-weight="700" fill="#c4282d">0<tspan font-size="13" font-weight="400" fill="#a6a49e">  days</tspan></text>
-<text x="30" y="190" font-size="11.5" fill="#c4282d">broken · 2d idle</text>
+<text x="30" y="190" font-size="11.5" fill="#c4282d">broken · 3d idle</text>
 
 <text x="800" y="124" text-anchor="end" font-size="10.5" letter-spacing="1.5" fill="#6e6e74">THIS YEAR · 2026</text>
 <text x="800" y="166" text-anchor="end" font-size="38" font-weight="700" fill="#ece9e2">351</text>
